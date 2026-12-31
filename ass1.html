@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Smart Mobile Store</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .navbar {
+            background-color: #000;
+            padding: 10px;
+            text-align: center;
+        }
+        .navbar a {
+            color: #fff;
+            margin: 0 16px;
+            font-size: 0.95em;
+            text-decoration: none;
+        }
+        .navbar a:hover { text-decoration: underline; }
+
+        .header-section {
+            background-color: #fff;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #000;
+        }
+
+        .section {
+            width: 82%;
+            margin: 24px auto;
+        }
+        .section h2 {
+            border-bottom: 1px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 14px;
+        }
+
+        .welcome-box {
+            background-color: #fff;
+            border-left: 4px solid #000;
+            padding: 14px 18px;
+            color: #000;
+            line-height: 1.7;
+        }
+
+        .two-col { display: table; width: 100%; }
+        .two-col .col {
+            display: table-cell;
+            width: 50%;
+            padding: 12px 18px;
+            border: 1px solid #000;
+            vertical-align: top;
+        }
+        .two-col .col h3 { color: #000; margin-bottom: 8px; }
+
+        .footer-section {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 14px;
+            margin-top: 24px;
+            font-size: 0.9em;
+        }
+        .footer-section a { color: #fff; }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#brands">Brands</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <img src="shop.png" class="shop-banner" alt="Smart Mobile Store">
+
+    <div class="header-section">
+        <h1>SMART MOBILE STORE</h1>
+        <h3>Your Trusted Mobile Shopping Destination</h3>
+    </div>
+
+    <div class="section" id="home">
+        <h2>Welcome</h2>
+        <div class="welcome-box">
+            Welcome to Smart Mobile Store. We provide the latest smartphones at affordable prices.
+            Explore different mobile brands and choose your favourite smartphone.
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="section" id="products">
+        <h2>Our Latest Smartphones</h2>
+        <table>
+            <tr>
+                <th>Image</th>
+                <th>Mobile Name</th>
+                <th>Features</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td style="text-align:center;"><img src="iphone.png" width="80" height="80" alt="iPhone"></td>
+                <td>Apple iPhone 16</td>
+                <td>128GB Storage, 48MP Camera</td>
+                <td>Rs. 69,900</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;"><img src="samsung.jpg" width="80" height="80" alt="Samsung"></td>
+                <td>Samsung Galaxy S25</td>
+                <td>256GB Storage, AMOLED Display</td>
+                <td>Rs. 80,999</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;"><img src="oneplus.jpg" width="80" height="80" alt="OnePlus"></td>
+                <td>OnePlus 13</td>
+                <td>256GB Storage, Fast Charging</td>
+                <td>Rs. 69,999</td>
+            </tr>
+            <tr>
+                <td style="text-align:center;"><img src="redmi.jpg" width="80" height="80" alt="Redmi"></td>
+                <td>Redmi Note 14</td>
+                <td>128GB Storage, 108MP Camera</td>
+                <td>Rs. 18,999</td>
+            </tr>
+        </table>
+    </div>
+
+    <hr>
+
+    <div class="section" id="brands">
+        <h2>Brands &amp; Categories</h2>
+        <div class="two-col">
+            <div class="col">
+                <h3>Available Brands</h3>
+                <ul>
+                    <li>Apple</li>
+                    <li>Samsung</li>
+                    <li>OnePlus</li>
+                    <li>Redmi</li>
+                    <li>Realme</li>
+                    <li>Vivo</li>
+                    <li>Oppo</li>
+                </ul>
+            </div>
+            <div class="col">
+                <h3>Popular Categories</h3>
+                <ol>
+                    <li>Budget Smartphones</li>
+                    <li>Gaming Smartphones</li>
+                    <li>Camera Smartphones</li>
+                    <li>Premium Smartphones</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="section" id="contact">
+        <h2>Contact Us</h2>
+        <table>
+            <tr>
+                <td><b>Store</b></td>
+                <td>Smart Mobile Store</td>
+            </tr>
+            <tr>
+                <td><b>Address</b></td>
+                <td>Main Market, Kopargaon, Maharashtra</td>
+            </tr>
+            <tr>
+                <td><b>Phone</b></td>
+                <td>+91 9876543210</td>
+            </tr>
+            <tr>
+                <td><b>Email</b></td>
+                <td>smartmobilestore@gmail.com</td>
+            </tr>
+            <tr>
+                <td><b>Links</b></td>
+                <td>
+                    <a href="mailto:smartmobilestore@gmail.com">Send Email</a> &nbsp;|&nbsp;
+                    <a href="https://www.google.com/">Visit Google</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer-section">
+        <a href="#home">Back to Top</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #000;
+}
+
+.shop-banner {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+h1 { font-size: 2em; color: #000; letter-spacing: 2px; }
+h2 { font-size: 1.3em; color: #000; margin-bottom: 10px; }
+h3 { font-size: 1em; color: #000; font-weight: normal; }
+
+p { line-height: 1.7; color: #000; font-size: 0.95em; }
+
+a { color: #000; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+hr { border: none; border-top: 1px solid #000; margin: 20px auto; width: 90%; }
+
+table { border-collapse: collapse; width: 100%; }
+td, th { padding: 10px 14px; border: 1px solid #000; font-size: 0.93em; color: #000; }
+th { background-color: #000; color: #fff; }
+tr:hover td { background-color: #f0f0f0; }
+
+img { border: 1px solid #000; border-radius: 4px; }
+
+ul li, ol li { margin: 5px 0; font-size: 0.93em; }
